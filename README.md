@@ -45,6 +45,15 @@ cd iEDA
 vim README.md  # 请参考iEDA项目的README中的操作进行构建
 ```
 
+## Docker
+
+也可以在 Docker 容器中运行综合和 STA，详见 [docker/README.md](docker/README.md)。
+
+```shell
+make docker      # 构建 Docker 镜像
+make docker-sta  # 在容器中运行综合 + STA
+```
+
 ## 评估样例设计
 
 项目包含一个样例设计GCD, 可通过以下命令进行综合, 并评估其在icsprout55工艺上的时序表现.

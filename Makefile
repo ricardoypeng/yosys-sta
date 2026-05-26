@@ -31,4 +31,6 @@ $(TIMING_RPT): $(SCRIPT_DIR)/sta.tcl $(SDC_FILE) $(NETLIST_SYN_V)
 clean:
 	-rm -rf result/
 
+-include docker/Makefile
+
 .PHONY: init syn sta clean

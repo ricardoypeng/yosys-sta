@@ -1,0 +1,31 @@
+# Git history — not needed in build context
+.git/
+.gitignore
+.gitmodules
+
+# Docker files — tarball is accessed via hard link oss-cad-suite.tgz at project root
+docker/
+
+# Build outputs
+result/
+*.log
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+.env.*
+
+# iEDA build artifacts — source is fresh-compiled in Docker
+iEDA/build/
+iEDA/bin/
+
+# Docs — not needed in image
+*.md
